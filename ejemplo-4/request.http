@@ -1,0 +1,26 @@
+GET http://localhost:3001/usuarios
+
+###
+GET http://localhost:3001/usuarios/2
+
+###
+GET http://localhost:3001/usuarios/99
+
+###
+POST http://localhost:3001/usuarios
+Content-Type: application/json
+
+{
+    "nombre": "Carlos"
+}
+
+###
+PUT http://localhost:3001/usuarios/2 
+Content-Type: application/json 
+
+{
+    "nombre": "Maria"
+}
+
+###
+DELETE http://localhost:3001/usuarios/2
